@@ -1,24 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-        body
-        {
-            display:flex;
+        body {
+            display: flex;
             flex-wrap: wrap;
-            gap :20px;
+            gap: 20px;
         }
-        div
-        {
-            height: 200px;
-            width:200px;
+
+        div {
+            height: 1200px;
+            width: 1200px;
             border: 2px solid black;
         }
-        .ba-color
-        {
+
+        .ba-color {
             /* background-color: rgb(241, 132, 132); */
             /* background-color: rgba(233, 87, 87, 0.665); */
             /* background-color: lightcoral; */
@@ -26,40 +26,60 @@
             /* background-color: hsl(15, 77%, 74%); */
             background-color: hsla(15, 77%, 74%, 0.664);
         }
-        .ba-image
-        {
+
+        .ba-image {
             /* background-image: url("image.png"); */
             /* background-image: url("https://hips.hearstapps.com/hmg-prod/images/tropical-waterfall-amazon-rain-forest-royalty-free-image-1728411255.jpg?crop=0.99956xw:1xh;center,top"); */
-            background-image: linear-gradient(to top,rgb(0, 38, 255), #0458f5, rgb(4, 169, 245), #8B5CF6,#FF6B9D,#FDBA74,#FF7F50);
-            position:relative;
+            background-image: linear-gradient(to top, rgb(0, 38, 255), #0458f5, rgb(4, 169, 245), #8B5CF6, #FF6B9D, #FDBA74, #FF7F50);
+            position: relative;
         }
 
-        .sun
-        {
-            position:absolute;
+        .sun {
+            position: absolute;
             height: 30%;
             width: 30%;
             /* border: 1px solid rgb(253, 107, 2); */
             border-radius: 50%;
-            top:20%;
-            left:32%;
-            background:linear-gradient(180deg, #FFF57B 0%, #FECC51 45%, #FA8607 100%);
+            top: 20%;
+            left: 32%;
+            background: linear-gradient(180deg, #FFF57B 0%, #FECC51 45%, #FA8607 100%);
             box-shadow: 0px 0px 18px 6px orange;
 
         }
-        .shadow
-        {
-             position:absolute;
+
+        .shadow {
+            position: absolute;
             height: 5%;
             width: 25%;
             border-radius: 50%;
-            top:55%;
-            left:35%;
+            top: 55%;
+            left: 35%;
             background: #fa840790;
             box-shadow: 0px 0px 2px 2px rgba(0, 0, 0, 0.047);
         }
+
+        #extra {
+            /* background-image: radial-gradient(circle ,  #f90000 0%,#0014f5 30% ); */
+            /* background-image: repeating-radial-gradient(circle ,  #f90000 0% ,#0303ff 8% ); */
+            /* border-radius: 50%; */
+
+            background: conic-gradient(from 90deg , red ,green , blue);
+
+            background: conic-gradient(from -45deg at 50% 50%,
+                    #fde047 0deg 90deg,
+                    /* Top face: Brightest (direct light) */
+                    #eab308 90deg 180deg,
+                    /* Right face: Mid-tone */
+                    #a16207 180deg 270deg,
+                    /* Bottom face: Darkest (in shadow) */
+                    #ca8a04 270deg 360deg
+                    /* Left face: Mid-dark tone */
+                );
+
+        }
     </style>
 </head>
+
 <body>
     <div class="ba-color">
         <p>This is a line inside div tag which will have a light red background color </p>
@@ -69,5 +89,10 @@
         <span class="sun"></span>
         <span class="shadow"></span>
     </div>
+
+    <div id="extra">
+
+    </div>
 </body>
+
 </html>
