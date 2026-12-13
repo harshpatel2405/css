@@ -1,0 +1,15 @@
+Transform 
+---------
+shape , size , position (rotate , skew)
+
+2D -> translate , skew , rotate , scale 
+3D -> translateZ , skewZ, rotateZ, scaleZ 
+
+
+
+Transition
+----------
+
+
+Animation
+---------
